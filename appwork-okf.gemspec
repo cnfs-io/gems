@@ -20,6 +20,15 @@ Gem::Specification.new do |spec|
 
   spec.metadata["homepage_uri"] = spec.homepage
 
+  # The engine catalog (partitia ARCHITECTURE §9), read by cnfs's recipe resolver and
+  # `cnfs engine list`: what this engine needs (gem names), the apps it fits (single, multi,
+  # any), where its tables go in a multi-tenant app, what it provides (tags), which installers
+  # run before its own, and a note. Lists are space-separated; a missing key is none.
+  spec.metadata["partitia.requires"] = "partitia-support"
+  spec.metadata["partitia.tenancy"] = "any"
+  spec.metadata["partitia.tables"] = "tenant"
+  spec.metadata["partitia.provides"] = "okf-bundles concepts markdown-sync"
+
   spec.files = Dir.chdir(File.expand_path(__dir__)) do
     Dir["{app,config,db,lib}/**/*", "MIT-LICENSE", "Rakefile", "README.md"]
   end
