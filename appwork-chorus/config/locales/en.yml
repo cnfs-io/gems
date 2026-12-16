@@ -1,0 +1,57 @@
+en:
+  appwork_chorus:
+    app_name: "Chorus"
+    actions:
+      new: "New"
+      new_model: "New %{model}"
+      edit: "Edit"
+      edit_model: "Edit %{model}"
+      show: "Show"
+      back: "Back"
+      destroy: "Destroy"
+      save: "Save"
+      cancel: "Cancel"
+    empty: "No %{model} yet."
+    confirm:
+      destroy: "Are you sure?"
+    unassigned: "Unassigned"
+    flash:
+      created: "%{model} was successfully created."
+      updated: "%{model} was successfully updated."
+      destroyed: "%{model} was successfully destroyed."
+
+  activerecord:
+    models:
+      appwork/chorus/agent:
+        one: "Agent"
+        other: "Agents"
+      appwork/chorus/workspace:
+        one: "Workspace"
+        other: "Workspaces"
+      appwork/chorus/artifact:
+        one: "Artifact"
+        other: "Artifacts"
+      appwork/chorus/external_account:
+        one: "External account"
+        other: "External accounts"
+    attributes:
+      appwork/chorus/agent:
+        name: "Name"
+        kind: "Kind"
+      appwork/chorus/workspace:
+        name: "Name"
+        description: "Description"
+      appwork/chorus/artifact:
+        workspace: "Workspace"
+        name: "Name"
+        kind: "Kind"
+        locator: "Locator"
+        description: "Description"
+      appwork/chorus/external_account:
+        name: "Name"
+        group: "Group"
+        account_id: "Account ID"
+        region: "Region"
+        default_role_arn: "Default role ARN"
+        project_id: "Project ID"
+        service_account_email: "Service account email"

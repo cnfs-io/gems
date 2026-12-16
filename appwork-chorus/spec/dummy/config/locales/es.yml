@@ -1,0 +1,46 @@
+es:
+  appwork_chorus:
+    app_name: "Chorus"
+    actions:
+      new: "Nuevo"
+      new_model: "Nuevo %{model}"
+      edit: "Editar"
+      edit_model: "Editar %{model}"
+      show: "Ver"
+      back: "Volver"
+      destroy: "Eliminar"
+      save: "Guardar"
+      cancel: "Cancelar"
+    empty: "Aún no hay %{model}."
+    confirm:
+      destroy: "¿Estás seguro?"
+    unassigned: "Sin asignar"
+    flash:
+      created: "%{model} se creó correctamente."
+      updated: "%{model} se actualizó correctamente."
+      destroyed: "%{model} se eliminó correctamente."
+
+  activerecord:
+    models:
+      appwork/chorus/agent:
+        one: "Agente"
+        other: "Agentes"
+      appwork/chorus/workspace:
+        one: "Espacio de trabajo"
+        other: "Espacios de trabajo"
+      appwork/chorus/artifact:
+        one: "Artefacto"
+        other: "Artefactos"
+    attributes:
+      appwork/chorus/agent:
+        name: "Nombre"
+        kind: "Tipo"
+      appwork/chorus/workspace:
+        name: "Nombre"
+        description: "Descripción"
+      appwork/chorus/artifact:
+        workspace: "Espacio de trabajo"
+        name: "Nombre"
+        kind: "Tipo"
+        locator: "Localizador"
+        description: "Descripción"
